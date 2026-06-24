@@ -5,7 +5,7 @@ export default function Home() {
   const [data, setData] = useState('');
 
   useEffect(() => {
-    fetch('http://localhost:3000')
+    fetch('https://backend-pawie.onrender.com')
       .then(res => res.json())
       .then(data => setData(data.mensaje));
   }, []);
