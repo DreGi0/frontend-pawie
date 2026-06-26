@@ -68,10 +68,10 @@ export default function Hero() {
                     className="text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl"
                     >
                     El lugar donde cuidar a{" "}
-                    <span className="text-soft">
+                    <span className="inline-block min-w-[5ch] text-soft">
                         {displayed}
                         <span className="animate-pulse">|</span>
-                    </span>{" "}
+                    </span>
                     se vuelve más simple.
                     </motion.h1>
 
