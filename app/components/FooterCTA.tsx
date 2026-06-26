@@ -111,7 +111,7 @@ export default function FooterCTA() {
 
             <div className="mt-20 border-t border-foreground/8 pt-8">
             <p className="text-sm text-foreground/30">
-                © 2025 Pawie · Hecho en El Salvador
+                © {new Date().getFullYear()} Pawie · Hecho en El Salvador
             </p>
             </div>
 
